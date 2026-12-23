@@ -40,7 +40,7 @@
     "@gltf-transform/extensions": "^4.5.1",
     "@testing-library/dom": "^10.4.2",
     "@types/draco3d": "^1.4.10",
-    "@types/node": "^24.12.2",
+    "@types/node": "^26.0.0",
     "draco3d": "^1.5.7",
     "eslint": "^10.0.0",
     "globals": "^17.4.0",
